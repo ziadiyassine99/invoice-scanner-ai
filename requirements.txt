@@ -1,0 +1,9 @@
+torch>=2.0.0
+torchvision
+transformers>=4.45.0
+accelerate
+bitsandbytes
+qwen-vl-utils
+pymupdf
+pillow
+
