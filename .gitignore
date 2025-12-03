@@ -1,11 +1,8 @@
 # Invoice files (user data - don't commit)
-facture.*
-invoice.*
-factura.*
-*.pdf
-*.jpg
-*.jpeg
-*.png
+# facture.*  # Uncomment to exclude your invoices
+# invoice.*
+# factura.*
+# *.pdf
 
 # Python
 __pycache__/
